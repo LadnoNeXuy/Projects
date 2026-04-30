@@ -1,0 +1,3264 @@
+Uri: https://fonts.googleapis.com/css2?family=Barlow:wght@100;200;300;400;500;600;700;800;900&family=Orbitron:wght@400;500;600;700;800;900&display=swap
+File Name: C:\Downloaded Web Sites\pixner.net\css2
+Content Type: text/css
+
+Uri: https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700,800|Ubuntu:300,400,500,700
+File Name: C:\Downloaded Web Sites\pixner.net\css-1
+Content Type: text/css
+
+Uri: https://fonts.googleapis.com/css?family=Open+Sans:400,400i,600,600i,700,700i,800&display=swap
+File Name: C:\Downloaded Web Sites\pixner.net\css
+Content Type: text/css
+
+Uri: https://fonts.gstatic.com/s/barlow/v13/7cHpv4kjgoGqM7EPCw.ttf
+File Name: C:\Downloaded Web Sites\pixner.net\s\barlow\v13\7cHpv4kjgoGqM7EPCw.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/barlow/v13/7cHqv4kjgoGqM7E30-8c4A.ttf
+File Name: C:\Downloaded Web Sites\pixner.net\s\barlow\v13\7cHqv4kjgoGqM7E30-8c4A.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/barlow/v13/7cHqv4kjgoGqM7E3j-wc4A.ttf
+File Name: C:\Downloaded Web Sites\pixner.net\s\barlow\v13\7cHqv4kjgoGqM7E3j-wc4A.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/barlow/v13/7cHqv4kjgoGqM7E3p-kc4A.ttf
+File Name: C:\Downloaded Web Sites\pixner.net\s\barlow\v13\7cHqv4kjgoGqM7E3p-kc4A.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/barlow/v13/7cHqv4kjgoGqM7E3q-0c4A.ttf
+File Name: C:\Downloaded Web Sites\pixner.net\s\barlow\v13\7cHqv4kjgoGqM7E3q-0c4A.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/barlow/v13/7cHqv4kjgoGqM7E3t-4c4A.ttf
+File Name: C:\Downloaded Web Sites\pixner.net\s\barlow\v13\7cHqv4kjgoGqM7E3t-4c4A.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/barlow/v13/7cHqv4kjgoGqM7E3w-oc4A.ttf
+File Name: C:\Downloaded Web Sites\pixner.net\s\barlow\v13\7cHqv4kjgoGqM7E3w-oc4A.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/barlow/v13/7cHqv4kjgoGqM7E3_-gc4A.ttf
+File Name: C:\Downloaded Web Sites\pixner.net\s\barlow\v13\7cHqv4kjgoGqM7E3_-gc4A.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/barlow/v13/7cHrv4kjgoGqM7E3b8s8.ttf
+File Name: C:\Downloaded Web Sites\pixner.net\s\barlow\v13\7cHrv4kjgoGqM7E3b8s8.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/opensans/v44/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk8ZkWVAexQ.ttf
+File Name: C:\Downloaded Web Sites\pixner.net\s\opensans\v44\memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk8ZkWVAexQ.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/opensans/v44/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0RkxhjWVAexQ.ttf
+File Name: C:\Downloaded Web Sites\pixner.net\s\opensans\v44\memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0RkxhjWVAexQ.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/opensans/v44/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0RkyFjWVAexQ.ttf
+File Name: C:\Downloaded Web Sites\pixner.net\s\opensans\v44\memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0RkyFjWVAexQ.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsg-1x4gaVc.ttf
+File Name: C:\Downloaded Web Sites\pixner.net\s\opensans\v44\memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsg-1x4gaVc.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsgH1x4gaVc.ttf
+File Name: C:\Downloaded Web Sites\pixner.net\s\opensans\v44\memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsgH1x4gaVc.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgshZ1x4gaVc.ttf
+File Name: C:\Downloaded Web Sites\pixner.net\s\opensans\v44\memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgshZ1x4gaVc.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsiH0B4gaVc.ttf
+File Name: C:\Downloaded Web Sites\pixner.net\s\opensans\v44\memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsiH0B4gaVc.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0B4gaVc.ttf
+File Name: C:\Downloaded Web Sites\pixner.net\s\opensans\v44\memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0B4gaVc.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/orbitron/v35/yMJMMIlzdpvBhQQL_SC3X9yhF25-T1nyGy6xpg.ttf
+File Name: C:\Downloaded Web Sites\pixner.net\s\orbitron\v35\yMJMMIlzdpvBhQQL_SC3X9yhF25-T1nyGy6xpg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/orbitron/v35/yMJMMIlzdpvBhQQL_SC3X9yhF25-T1nyKS6xpg.ttf
+File Name: C:\Downloaded Web Sites\pixner.net\s\orbitron\v35\yMJMMIlzdpvBhQQL_SC3X9yhF25-T1nyKS6xpg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/orbitron/v35/yMJMMIlzdpvBhQQL_SC3X9yhF25-T1nymymxpg.ttf
+File Name: C:\Downloaded Web Sites\pixner.net\s\orbitron\v35\yMJMMIlzdpvBhQQL_SC3X9yhF25-T1nymymxpg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/orbitron/v35/yMJMMIlzdpvBhQQL_SC3X9yhF25-T1nysimxpg.ttf
+File Name: C:\Downloaded Web Sites\pixner.net\s\orbitron\v35\yMJMMIlzdpvBhQQL_SC3X9yhF25-T1nysimxpg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/orbitron/v35/yMJMMIlzdpvBhQQL_SC3X9yhF25-T1nyxSmxpg.ttf
+File Name: C:\Downloaded Web Sites\pixner.net\s\orbitron\v35\yMJMMIlzdpvBhQQL_SC3X9yhF25-T1nyxSmxpg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/orbitron/v35/yMJMMIlzdpvBhQQL_SC3X9yhF25-T1ny_Cmxpg.ttf
+File Name: C:\Downloaded Web Sites\pixner.net\s\orbitron\v35\yMJMMIlzdpvBhQQL_SC3X9yhF25-T1ny_Cmxpg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/ubuntu/v21/4iCs6KVjbNBYlgoKfw7z.ttf
+File Name: C:\Downloaded Web Sites\pixner.net\s\ubuntu\v21\4iCs6KVjbNBYlgoKfw7z.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/ubuntu/v21/4iCv6KVjbNBYlgoC1CzjsGyI.ttf
+File Name: C:\Downloaded Web Sites\pixner.net\s\ubuntu\v21\4iCv6KVjbNBYlgoC1CzjsGyI.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/ubuntu/v21/4iCv6KVjbNBYlgoCjC3jsGyI.ttf
+File Name: C:\Downloaded Web Sites\pixner.net\s\ubuntu\v21\4iCv6KVjbNBYlgoCjC3jsGyI.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/ubuntu/v21/4iCv6KVjbNBYlgoCxCvjsGyI.ttf
+File Name: C:\Downloaded Web Sites\pixner.net\s\ubuntu\v21\4iCv6KVjbNBYlgoCxCvjsGyI.ttf
+Content Type: font/ttf
+
+Uri: https://pixner.net/dooplo3/
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\index.htm
+Content Type: text/html
+
+Uri: https://pixner.net/dooplo3/assets/css/aos.css
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\css\aos.css
+Content Type: text/css
+
+Uri: https://pixner.net/dooplo3/assets/css/bootstrap.min.css
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\css\bootstrap.min.css
+Content Type: text/css
+
+Uri: https://pixner.net/dooplo3/assets/css/main.css
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\css\main.css
+Content Type: text/css
+
+Uri: https://pixner.net/dooplo3/assets/css/odometer.css
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\css\odometer.css
+Content Type: text/css
+
+Uri: https://pixner.net/dooplo3/assets/css/owl.carousel.min.css
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\css\owl.carousel.min.css
+Content Type: text/css
+
+Uri: https://pixner.net/dooplo3/assets/images/banner/banner-shape.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\banner\banner-shape.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/banner/scroll.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\banner\scroll.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/core/02.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\core\02.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/core/03.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\core\03.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/core/04.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\core\04.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/core/05.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\core\05.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/core/06.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\core\06.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/fav.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\fav.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/feature/feature01.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\feature\feature01.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/feature/feature02.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\feature\feature02.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/feature/feature03.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\feature\feature03.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/feature/feature04.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\feature\feature04.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/feature/feature05.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\feature\feature05.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/feature/feature06.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\feature\feature06.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/home-v1/index.PNG
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\home-v1\index.PNG
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/home-v1/index2.PNG
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\home-v1\index2.PNG
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/home-v2/index-2.PNG
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\home-v2\index-2.PNG
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/home-v2/index-3.PNG
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\home-v2\index-3.PNG
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/home-v2/index-4.PNG
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\home-v2\index-4.PNG
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/home-v2/index-5.PNG
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\home-v2\index-5.PNG
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/home-v2/index.PNG
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\home-v2\index.PNG
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/icons/arrow.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\icons\arrow.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/icons/arrow2.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\icons\arrow2.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/inner-v1/404.PNG
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\inner-v1\404.PNG
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/inner-v1/about.PNG
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\inner-v1\about.PNG
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/inner-v1/affiliate.PNG
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\inner-v1\affiliate.PNG
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/inner-v1/awards.PNG
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\inner-v1\awards.PNG
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/inner-v1/bonus.PNG
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\inner-v1\bonus.PNG
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/inner-v1/cart.PNG
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\inner-v1\cart.PNG
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/inner-v1/contact.PNG
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\inner-v1\contact.PNG
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/inner-v1/faq.PNG
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\inner-v1\faq.PNG
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/inner-v1/how-it-work.PNG
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\inner-v1\how-it-work.PNG
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/inner-v1/lottery.PNG
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\inner-v1\lottery.PNG
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/inner-v1/play.PNG
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\inner-v1\play.PNG
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/inner-v1/terms-conditions-details.PNG
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\inner-v1\terms-conditions-details.PNG
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/inner-v1/terms-conditions.PNG
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\inner-v1\terms-conditions.PNG
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/inner-v1/tournaments.PNG
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\inner-v1\tournaments.PNG
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/inner-v2/about-us.PNG
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\inner-v2\about-us.PNG
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/inner-v2/accounts-1.PNG
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\inner-v2\accounts-1.PNG
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/inner-v2/accounts-2.PNG
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\inner-v2\accounts-2.PNG
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/inner-v2/accounts-3.PNG
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\inner-v2\accounts-3.PNG
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/inner-v2/affiliate.PNG
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\inner-v2\affiliate.PNG
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/inner-v2/calculate-shipping-1.PNG
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\inner-v2\calculate-shipping-1.PNG
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/inner-v2/calculate-shipping-2.PNG
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\inner-v2\calculate-shipping-2.PNG
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/inner-v2/careers-details.PNG
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\inner-v2\careers-details.PNG
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/inner-v2/careers.PNG
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\inner-v2\careers.PNG
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/inner-v2/checkout.PNG
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\inner-v2\checkout.PNG
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/inner-v2/community.PNG
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\inner-v2\community.PNG
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/inner-v2/error.PNG
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\inner-v2\error.PNG
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/inner-v2/features.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\inner-v2\features.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/inner-v2/games-details.PNG
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\inner-v2\games-details.PNG
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/inner-v2/games.PNG
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\inner-v2\games.PNG
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/inner-v2/group-details.PNG
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\inner-v2\group-details.PNG
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/inner-v2/group-finder.PNG
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\inner-v2\group-finder.PNG
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/inner-v2/help-center-2.PNG
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\inner-v2\help-center-2.PNG
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/inner-v2/help-center-3.PNG
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\inner-v2\help-center-3.PNG
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/inner-v2/help-center.PNG
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\inner-v2\help-center.PNG
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/inner-v2/how-works.PNG
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\inner-v2\how-works.PNG
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/inner-v2/leaderboard.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\inner-v2\leaderboard.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/inner-v2/matchfinders.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\inner-v2\matchfinders.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/inner-v2/play-as-you-go.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\inner-v2\play-as-you-go.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/inner-v2/privacy-policy.PNG
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\inner-v2\privacy-policy.PNG
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/inner-v2/private-profile.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\inner-v2\private-profile.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/inner-v2/public-profile.PNG
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\inner-v2\public-profile.PNG
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/inner-v2/shop-cart.PNG
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\inner-v2\shop-cart.PNG
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/inner-v2/shop-details-2.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\inner-v2\shop-details-2.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/inner-v2/shop-details-3.PNG
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\inner-v2\shop-details-3.PNG
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/inner-v2/shop-details.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\inner-v2\shop-details.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/inner-v2/shop.PNG
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\inner-v2\shop.PNG
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/inner-v2/sign-in.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\inner-v2\sign-in.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/inner-v2/sign-up.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\inner-v2\sign-up.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/inner-v2/terms-conditions.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\inner-v2\terms-conditions.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/inner-v2/tournament-details.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\inner-v2\tournament-details.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/inner-v2/tournament.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\inner-v2\tournament.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/logo.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\logo.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/mocup/01.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\mocup\01.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/mocup/02.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\mocup\02.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/mocup/03.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\mocup\03.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/mocup/04.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\mocup\04.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/purchase/home.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\purchase\home.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/purchase/left.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\purchase\left.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/purchase/right.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\purchase\right.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/support/01.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\support\01.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/support/02.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\support\02.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/images/support/03.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\images\support\03.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/assets/js/aos.js
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\js\aos.js
+Content Type: application/javascript
+
+Uri: https://pixner.net/dooplo3/assets/js/bootstrap.min.js
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\js\bootstrap.min.js
+Content Type: application/javascript
+
+Uri: https://pixner.net/dooplo3/assets/js/jquery-3.3.1.min.js
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\js\jquery-3.3.1.min.js
+Content Type: application/javascript
+
+Uri: https://pixner.net/dooplo3/assets/js/main.js
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\js\main.js
+Content Type: application/javascript
+
+Uri: https://pixner.net/dooplo3/assets/js/odometer.min.js
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\js\odometer.min.js
+Content Type: application/javascript
+
+Uri: https://pixner.net/dooplo3/assets/js/owl.carousel.min.js
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\js\owl.carousel.min.js
+Content Type: application/javascript
+
+Uri: https://pixner.net/dooplo3/assets/js/viewport.jquery.js
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\assets\js\viewport.jquery.js
+Content Type: application/javascript
+
+Uri: https://pixner.net/dooplo3/main-v1/404.html
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\404.html
+Content Type: text/html
+
+Uri: https://pixner.net/dooplo3/main-v1/about.html
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\about.html
+Content Type: text/html
+
+Uri: https://pixner.net/dooplo3/main-v1/affiliate.html
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\affiliate.html
+Content Type: text/html
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/css/ajax-loader.gif
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\css\ajax-loader.gif
+Content Type: image/gif
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/css/bootstrap.min.css
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\css\bootstrap.min.css
+Content Type: text/css
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/css/plugin.css
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\css\plugin.css
+Content Type: text/css
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/css/responsive.css
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\css\responsive.css
+Content Type: text/css
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/css/style.css
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\css\style.css
+Content Type: text/css
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/fonts/fa-brands-400.eot
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\fonts\fa-brands-400.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/fonts/fa-brands-400.eot?
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\fonts\fa-brands-400-1.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/fonts/fa-brands-400.svg
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\fonts\fa-brands-400.svg
+Content Type: image/svg+xml
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/fonts/fa-brands-400.ttf
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\fonts\fa-brands-400.ttf
+Content Type: font/ttf
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/fonts/fa-brands-400.woff
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\fonts\fa-brands-400.woff
+Content Type: font/woff
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/fonts/fa-brands-400.woff2
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\fonts\fa-brands-400.woff2
+Content Type: font/woff2
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/fonts/fa-regular-400.eot
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\fonts\fa-regular-400.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/fonts/fa-regular-400.eot?
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\fonts\fa-regular-400-1.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/fonts/fa-regular-400.svg
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\fonts\fa-regular-400.svg
+Content Type: image/svg+xml
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/fonts/fa-regular-400.ttf
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\fonts\fa-regular-400.ttf
+Content Type: font/ttf
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/fonts/fa-regular-400.woff
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\fonts\fa-regular-400.woff
+Content Type: font/woff
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/fonts/fa-regular-400.woff2
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\fonts\fa-regular-400.woff2
+Content Type: font/woff2
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/fonts/fa-solid-900.eot
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\fonts\fa-solid-900.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/fonts/fa-solid-900.eot?
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\fonts\fa-solid-900-1.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/fonts/fa-solid-900.svg
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\fonts\fa-solid-900.svg
+Content Type: image/svg+xml
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/fonts/fa-solid-900.ttf
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\fonts\fa-solid-900.ttf
+Content Type: font/ttf
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/fonts/fa-solid-900.woff
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\fonts\fa-solid-900.woff
+Content Type: font/woff
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/fonts/fa-solid-900.woff2
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\fonts\fa-solid-900.woff2
+Content Type: font/woff2
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/fonts/icofont.woff
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\fonts\icofont.woff
+Content Type: font/woff
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/fonts/icofont.woff2
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\fonts\icofont.woff2
+Content Type: font/woff2
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/404-bg.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\404-bg.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/404.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\404.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/about-video-bg.jpg
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\about-video-bg.jpg
+Content Type: image/jpeg
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/affiliate/ic1.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\affiliate\ic1.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/affiliate/ic10.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\affiliate\ic10.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/affiliate/ic2.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\affiliate\ic2.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/affiliate/ic3.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\affiliate\ic3.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/affiliate/ic4.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\affiliate\ic4.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/affiliate/ic5.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\affiliate\ic5.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/affiliate/ic6.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\affiliate\ic6.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/affiliate/ic7.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\affiliate\ic7.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/affiliate/ic8.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\affiliate\ic8.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/affiliate/ic9.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\affiliate\ic9.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/affiliate/ps1.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\affiliate\ps1.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/affiliate/ps2.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\affiliate\ps2.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/affiliate/ps3.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\affiliate\ps3.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/affiliate/ref-comm.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\affiliate\ref-comm.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/awards/ic1.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\awards\ic1.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/awards/ic2.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\awards\ic2.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/awards/ic3.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\awards\ic3.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/awards/ic4.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\awards\ic4.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/awards/ic5.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\awards\ic5.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/awards/ic6.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\awards\ic6.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/bonus/bg-bonus.jpg
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\bonus\bg-bonus.jpg
+Content Type: image/jpeg
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/bonus/dbicon.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\bonus\dbicon.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/bonus/dbicon2.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\bonus\dbicon2.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/bonus/ic1.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\bonus\ic1.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/bonus/ic2.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\bonus\ic2.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/bonus/ic3.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\bonus\ic3.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/bonus/ic4.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\bonus\ic4.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/bonus/ic5.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\bonus\ic5.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/bonus/ic6.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\bonus\ic6.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/breadcrumb/about.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\breadcrumb\about.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/breadcrumb/affiliate.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\breadcrumb\affiliate.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/breadcrumb/awards.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\breadcrumb\awards.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/breadcrumb/bonus.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\breadcrumb\bonus.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/breadcrumb/cart-bg.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\breadcrumb\cart-bg.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/breadcrumb/contact.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\breadcrumb\contact.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/breadcrumb/faq.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\breadcrumb\faq.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/breadcrumb/how-it-work.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\breadcrumb\how-it-work.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/breadcrumb/lottery.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\breadcrumb\lottery.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/breadcrumb/play.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\breadcrumb\play.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/breadcrumb/tc.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\breadcrumb\tc.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/breadcrumb/tournaments.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\breadcrumb\tournaments.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/contact-left.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\contact-left.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/draw-time-bg.jpg
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\draw-time-bg.jpg
+Content Type: image/jpeg
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/favicon.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\favicon.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/feature/icon1.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\feature\icon1.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/feature/icon2.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\feature\icon2.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/feature/icon3.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\feature\icon3.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/feature/payout.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\feature\payout.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/feature/reward.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\feature\reward.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/feature/security.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\feature\security.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/featuredgame-bg.jpg
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\featuredgame-bg.jpg
+Content Type: image/jpeg
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/footerbg.jpg
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\footerbg.jpg
+Content Type: image/jpeg
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/funfact/icon1.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\funfact\icon1.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/funfact/icon2.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\funfact\icon2.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/funfact/icon3.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\funfact\icon3.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/game/icon1.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\game\icon1.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/game/icon2.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\game\icon2.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/game/icon3.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\game\icon3.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/get-start.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\get-start.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/h-play/ic1.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\h-play\ic1.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/h-play/ic2.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\h-play\ic2.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/h-play/ic3.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\h-play\ic3.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/h-play/ic4.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\h-play\ic4.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/h-shapes/award/award.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\h-shapes\award\award.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/h-shapes/award/bg.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\h-shapes\award\bg.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/h-shapes/bitcoin1.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\h-shapes\bitcoin1.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/h-shapes/bitcoin2.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\h-shapes\bitcoin2.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/h-shapes/giftbox/bg.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\h-shapes\giftbox\bg.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/h-shapes/giftbox/gift.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\h-shapes\giftbox\gift.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/h-shapes/man222.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\h-shapes\man222.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/h-shapes/phone.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\h-shapes\phone.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/h-shapes/ripple.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\h-shapes\ripple.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/h-shapes/ripple1.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\h-shapes\ripple1.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/h-shapes/shape.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\h-shapes\shape.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/h-shapes/shield/bg.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\h-shapes\shield\bg.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/h-shapes/shield/shield.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\h-shapes\shield\shield.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/heroarea.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\heroarea.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/herobg2.jpg
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\herobg2.jpg
+Content Type: image/jpeg
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/how-play.jpg
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\how-play.jpg
+Content Type: image/jpeg
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/howitwork/bg-shape.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\howitwork\bg-shape.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/howitwork/ic1.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\howitwork\ic1.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/howitwork/ic2.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\howitwork\ic2.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/howitwork/ic3.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\howitwork\ic3.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/icon1.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\icon1.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/icon2.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\icon2.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/icon3.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\icon3.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/icon4.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\icon4.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/icon5.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\icon5.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/logo.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\logo.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/lottery-video.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\lottery-video.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/lottery/st1.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\lottery\st1.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/lottery/st2.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\lottery\st2.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/mail-box.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\mail-box.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/newsletter.jpg
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\newsletter.jpg
+Content Type: image/jpeg
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/our-vision.jpg
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\our-vision.jpg
+Content Type: image/jpeg
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/payment/bitcoin.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\payment\bitcoin.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/payment/dabit-card.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\payment\dabit-card.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/payment/ether.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\payment\ether.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/payment/litecoin.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\payment\litecoin.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/payment/paypal.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\payment\paypal.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/payment/rippel.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\payment\rippel.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/people/p1.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\people\p1.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/people/p2.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\people\p2.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/people/p3.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\people\p3.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/people/p4.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\people\p4.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/people/p5.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\people\p5.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/people/p6.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\people\p6.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/people/shape1.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\people\shape1.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/people/shape2.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\people\shape2.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/people/shape3.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\people\shape3.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/play-icon-red.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\play-icon-red.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/play/ic1.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\play\ic1.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/play/ic11.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\play\ic11.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/play/ic2.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\play\ic2.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/play/ic22.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\play\ic22.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/play/ic3.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\play\ic3.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/play/ic33.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\play\ic33.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/play/ic4.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\play\ic4.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/play/ic44.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\play\ic44.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/play/ic5.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\play\ic5.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/play/ic55.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\play\ic55.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/play/ic6.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\play\ic6.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/play/ic66.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\play\ic66.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/play/icon1.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\play\icon1.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/play/icon2.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\play\icon2.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/play/icon3.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\play\icon3.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/play/people.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\play\people.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/play/playgame-bg.jpg
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\play\playgame-bg.jpg
+Content Type: image/jpeg
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/question-left.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\question-left.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/review.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\review.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/tc.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\tc.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/team/blog-icon.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\team\blog-icon.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/team/community-icon.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\team\community-icon.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/team/team-top-area.jpg
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\team\team-top-area.jpg
+Content Type: image/jpeg
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/team/team1.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\team\team1.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/team/team2.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\team\team2.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/team/team3.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\team\team3.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/team/team4.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\team\team4.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/tikit-icon.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\tikit-icon.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/vision/icon1.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\vision\icon1.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/vision/icon2.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\vision\icon2.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/images/vision/icon3.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\images\vision\icon3.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/js/bootstrap.min.js
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\js\bootstrap.min.js
+Content Type: application/javascript
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/js/jquery.js
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\js\jquery.js
+Content Type: application/javascript
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/js/main.js
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\js\main.js
+Content Type: application/javascript
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/js/mousemoveparallax.js
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\js\mousemoveparallax.js
+Content Type: application/javascript
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/js/plugin.js
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\js\plugin.js
+Content Type: application/javascript
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/js/popper.min.js
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\js\popper.min.js
+Content Type: application/javascript
+
+Uri: https://pixner.net/dooplo3/main-v1/assets/js/TweenMax.js
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\assets\js\TweenMax.js
+Content Type: application/javascript
+
+Uri: https://pixner.net/dooplo3/main-v1/awards.html
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\awards.html
+Content Type: text/html
+
+Uri: https://pixner.net/dooplo3/main-v1/bonus.html
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\bonus.html
+Content Type: text/html
+
+Uri: https://pixner.net/dooplo3/main-v1/cart.html
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\cart.html
+Content Type: text/html
+
+Uri: https://pixner.net/dooplo3/main-v1/contact.html
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\contact.html
+Content Type: text/html
+
+Uri: https://pixner.net/dooplo3/main-v1/faq.html
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\faq.html
+Content Type: text/html
+
+Uri: https://pixner.net/dooplo3/main-v1/how-it-work.html
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\how-it-work.html
+Content Type: text/html
+
+Uri: https://pixner.net/dooplo3/main-v1/index.html
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\index.html
+Content Type: text/html
+
+Uri: https://pixner.net/dooplo3/main-v1/index2.html
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\index2.html
+Content Type: text/html
+
+Uri: https://pixner.net/dooplo3/main-v1/lottery.html
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\lottery.html
+Content Type: text/html
+
+Uri: https://pixner.net/dooplo3/main-v1/play.html
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\play.html
+Content Type: text/html
+
+Uri: https://pixner.net/dooplo3/main-v1/terms-conditions-details.html
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\terms-conditions-details.html
+Content Type: text/html
+
+Uri: https://pixner.net/dooplo3/main-v1/terms-conditions.html
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\terms-conditions.html
+Content Type: text/html
+
+Uri: https://pixner.net/dooplo3/main-v1/tournaments.html
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v1\tournaments.html
+Content Type: text/html
+
+Uri: https://pixner.net/dooplo3/main-v2/about-us.html
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\about-us.html
+Content Type: text/html
+
+Uri: https://pixner.net/dooplo3/main-v2/accounts-1.html
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\accounts-1.html
+Content Type: text/html
+
+Uri: https://pixner.net/dooplo3/main-v2/accounts-2.html
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\accounts-2.html
+Content Type: text/html
+
+Uri: https://pixner.net/dooplo3/main-v2/accounts-3.html
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\accounts-3.html
+Content Type: text/html
+
+Uri: https://pixner.net/dooplo3/main-v2/affiliate.html
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\affiliate.html
+Content Type: text/html
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/css/arafat-font.css
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\css\arafat-font.css
+Content Type: text/css
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/css/bootstrap.min.css
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\css\bootstrap.min.css
+Content Type: text/css
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/css/fontawesome.min.css
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\css\fontawesome.min.css
+Content Type: text/css
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/css/jquery-ui.css
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\css\jquery-ui.css
+Content Type: text/css
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/css/plugin/animate.css
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\css\plugin\animate.css
+Content Type: text/css
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/css/plugin/magnific-popup.css
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\css\plugin\magnific-popup.css
+Content Type: text/css
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/css/plugin/nice-select.css
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\css\plugin\nice-select.css
+Content Type: text/css
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/css/plugin/odometer.css
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\css\plugin\odometer.css
+Content Type: text/css
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/css/plugin/owl.carousel.min.css
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\css\plugin\owl.carousel.min.css
+Content Type: text/css
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/css/plugin/slick.css
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\css\plugin\slick.css
+Content Type: text/css
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/css/style.css
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\css\style.css
+Content Type: text/css
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/about-bg.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\about-bg.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/about-us2-illus.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\about-us2-illus.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/account-banner-bg.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\account-banner-bg.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/affiliate-banner-bg.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\affiliate-banner-bg.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/affiliate-banner-illus.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\affiliate-banner-illus.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/affiliate-illus.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\affiliate-illus.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/banner-about-bg.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\banner-about-bg.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/banner-about-illus.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\banner-about-illus.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/banner-bg-index-4.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\banner-bg-index-4.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/banner-bg-index-5.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\banner-bg-index-5.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/banner-careers-illus.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\banner-careers-illus.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/banner-checkout-illus.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\banner-checkout-illus.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/banner-features-bg.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\banner-features-bg.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/banner-how-works-illus.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\banner-how-works-illus.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/banner-illus-1.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\banner-illus-1.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/banner-illus-2.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\banner-illus-2.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/banner-illus-3.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\banner-illus-3.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/banner-illus-4.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\banner-illus-4.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/banner-img-1.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\banner-img-1.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/banner-img-2.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\banner-img-2.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/banner-img-3.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\banner-img-3.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/banner-index-2-bg.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\banner-index-2-bg.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/banner-index-3-illus.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\banner-index-3-illus.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/banner-index-bg.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\banner-index-bg.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/banner-play-go-illus.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\banner-play-go-illus.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/banner-shape-1.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\banner-shape-1.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/banner-shape-10.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\banner-shape-10.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/banner-shape-11.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\banner-shape-11.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/banner-shape-2.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\banner-shape-2.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/banner-shape-3.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\banner-shape-3.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/banner-shape-4.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\banner-shape-4.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/banner-shape-5.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\banner-shape-5.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/banner-shape-6.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\banner-shape-6.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/banner-shape-7.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\banner-shape-7.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/banner-shape-8.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\banner-shape-8.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/banner-shape-9.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\banner-shape-9.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/bracket-line.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\bracket-line.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/browse-game-img-1.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\browse-game-img-1.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/browse-game-img-10.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\browse-game-img-10.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/browse-game-img-11.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\browse-game-img-11.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/browse-game-img-12.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\browse-game-img-12.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/browse-game-img-13.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\browse-game-img-13.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/browse-game-img-14.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\browse-game-img-14.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/browse-game-img-15.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\browse-game-img-15.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/browse-game-img-16.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\browse-game-img-16.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/browse-game-img-17.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\browse-game-img-17.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/browse-game-img-18.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\browse-game-img-18.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/browse-game-img-19.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\browse-game-img-19.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/browse-game-img-2.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\browse-game-img-2.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/browse-game-img-20.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\browse-game-img-20.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/browse-game-img-21.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\browse-game-img-21.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/browse-game-img-22.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\browse-game-img-22.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/browse-game-img-23.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\browse-game-img-23.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/browse-game-img-24.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\browse-game-img-24.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/browse-game-img-3.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\browse-game-img-3.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/browse-game-img-4.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\browse-game-img-4.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/browse-game-img-5.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\browse-game-img-5.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/browse-game-img-6.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\browse-game-img-6.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/browse-game-img-7.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\browse-game-img-7.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/browse-game-img-8.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\browse-game-img-8.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/browse-game-img-9.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\browse-game-img-9.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/call-action-bg.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\call-action-bg.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/call-action-illus.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\call-action-illus.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/call-action2-bg.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\call-action2-bg.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/community-banner-illus.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\community-banner-illus.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/compete-img-1.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\compete-img-1.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/compete-img-2.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\compete-img-2.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/compete-img-3.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\compete-img-3.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/compete-img-4.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\compete-img-4.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/compete-img-5.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\compete-img-5.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/compete-img-6.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\compete-img-6.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/counter-illus.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\counter-illus.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/error-bg.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\error-bg.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/error-illus.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\error-illus.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/explore-games-shape.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\explore-games-shape.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/explore-our-games-bg.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\explore-our-games-bg.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/fav.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\fav.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/features-eight-illus.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\features-eight-illus.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/features-five-bg.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\features-five-bg.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/features-five-illus.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\features-five-illus.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/features-four-bg.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\features-four-bg.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/features-four-illus.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\features-four-illus.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/features-illus.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\features-illus.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/features-second-bg.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\features-second-bg.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/features-second-illus.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\features-second-illus.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/features-seven-illus.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\features-seven-illus.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/features-six-illus.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\features-six-illus.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/features-three-illus.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\features-three-illus.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/friend-img-1.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\friend-img-1.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/friend-img-2.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\friend-img-2.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/friend-img-3.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\friend-img-3.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/friend-img-4.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\friend-img-4.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/friend-img-5.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\friend-img-5.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/friend-img-6.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\friend-img-6.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/game-banner-illus-1.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\game-banner-illus-1.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/game-banner-illus-2.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\game-banner-illus-2.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/game-banner-illus-3.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\game-banner-illus-3.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/game-banner-illus-4.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\game-banner-illus-4.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/game-controler .png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\game-controler .png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/group-details-bg.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\group-details-bg.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/group-finder-illus.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\group-finder-illus.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/how-play-illus.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\how-play-illus.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/about-icon-1.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\about-icon-1.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/about-icon-2.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\about-icon-2.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/about-icon-3.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\about-icon-3.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/about-icon-4.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\about-icon-4.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/about-icon-5.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\about-icon-5.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/about-icon-6.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\about-icon-6.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/about-icon-7.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\about-icon-7.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/achievements-icon-1.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\achievements-icon-1.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/achievements-icon-2.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\achievements-icon-2.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/achievements-icon-3.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\achievements-icon-3.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/achievements-icon-4.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\achievements-icon-4.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/achievements-icon-5.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\achievements-icon-5.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/affiliate-icon.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\affiliate-icon.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/badges-icon.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\badges-icon.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/balance-icon.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\balance-icon.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/btc.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\btc.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/care-icon.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\care-icon.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/cart-icon.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\cart-icon.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/cash-icon.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\cash-icon.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/chat-icon.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\chat-icon.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/check.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\check.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/coin-icon.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\coin-icon.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/collection-icon-1.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\collection-icon-1.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/collection-icon-2.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\collection-icon-2.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/collection-icon-3.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\collection-icon-3.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/collection-icon-4.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\collection-icon-4.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/collection-icon-5.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\collection-icon-5.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/collection-icon-6.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\collection-icon-6.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/comma.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\comma.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/comment-icon.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\comment-icon.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/comment-icon2.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\comment-icon2.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/comments-icon.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\comments-icon.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/content-icon.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\content-icon.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/copy-icon.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\copy-icon.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/counter-icon-1.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\counter-icon-1.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/counter-icon-2.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\counter-icon-2.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/counter-icon-3.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\counter-icon-3.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/counter-icon-4.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\counter-icon-4.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/counter-icon-5.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\counter-icon-5.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/counter-icon-6.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\counter-icon-6.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/counter-icon-7.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\counter-icon-7.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/dashboard-icon.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\dashboard-icon.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/date-icon.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\date-icon.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/dot-icon.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\dot-icon.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/earning-icon-1.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\earning-icon-1.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/earning-icon-2.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\earning-icon-2.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/edit-icon.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\edit-icon.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/emoji-1.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\emoji-1.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/emoji-2.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\emoji-2.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/emoji-3.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\emoji-3.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/emoji-4.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\emoji-4.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/faq-arrow.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\faq-arrow.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/faq-icon.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\faq-icon.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/feature-icon-1.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\feature-icon-1.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/feature-icon-2.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\feature-icon-2.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/feature-icon-3.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\feature-icon-3.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/feature-icon-4.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\feature-icon-4.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/feature-icon-5.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\feature-icon-5.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/feature-icon-6.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\feature-icon-6.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/formats-icon-1.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\formats-icon-1.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/formats-icon-2.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\formats-icon-2.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/formats-icon-3.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\formats-icon-3.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/formats-icon-4.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\formats-icon-4.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/formats-icon-5.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\formats-icon-5.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/formats-icon-6.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\formats-icon-6.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/friend-img-add.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\friend-img-add.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/how-play-icon-1.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\how-play-icon-1.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/how-play-icon-2.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\how-play-icon-2.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/how-play-icon-3.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\how-play-icon-3.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/how-works-icon-1.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\how-works-icon-1.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/how-works-icon-2.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\how-works-icon-2.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/how-works-icon-3.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\how-works-icon-3.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/icon-varified.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\icon-varified.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/img-outline.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\img-outline.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/info-icon-1.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\info-icon-1.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/info-icon-2.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\info-icon-2.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/info-icon-3.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\info-icon-3.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/join-icon.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\join-icon.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/level-icon.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\level-icon.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/like-icon.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\like-icon.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/like2-icon.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\like2-icon.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/logo-outline-2.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\logo-outline-2.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/logo-outline-3.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\logo-outline-3.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/logo-outline.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\logo-outline.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/logout-icon.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\logout-icon.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/love-icon.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\love-icon.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/nofify-icon.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\nofify-icon.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/participant-icon.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\participant-icon.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/play-icon.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\play-icon.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/play2-icon.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\play2-icon.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/points-icon-1.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\points-icon-1.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/points-icon-2.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\points-icon-2.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/points-icon-3.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\points-icon-3.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/points-icon-4.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\points-icon-4.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/points-icon-5.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\points-icon-5.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/points-icon-6.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\points-icon-6.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/points-icon-7.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\points-icon-7.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/points-icon-8.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\points-icon-8.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/purchasing-icon-1.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\purchasing-icon-1.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/purchasing-icon-2.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\purchasing-icon-2.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/purchasing-icon-3.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\purchasing-icon-3.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/purchasing-icon-4.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\purchasing-icon-4.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/react-icon.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\react-icon.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/report-icon.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\report-icon.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/rewarded-icon-1.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\rewarded-icon-1.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/rewarded-icon-2.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\rewarded-icon-2.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/rewarded-icon-3.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\rewarded-icon-3.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/search-icon.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\search-icon.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/share-icon.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\share-icon.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/share2-icon.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\share2-icon.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/stats-icon.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\stats-icon.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/thophies-3.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\thophies-3.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/thophies-gold-2.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\thophies-gold-2.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/thophies-gold-3.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\thophies-gold-3.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/thophies-gold-4.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\thophies-gold-4.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/thophies-gold-5.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\thophies-gold-5.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/thophies-gold.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\thophies-gold.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/thophies-silver.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\thophies-silver.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/top-groups-logo-1.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\top-groups-logo-1.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/top-groups-logo-10.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\top-groups-logo-10.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/top-groups-logo-11.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\top-groups-logo-11.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/top-groups-logo-12.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\top-groups-logo-12.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/top-groups-logo-13.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\top-groups-logo-13.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/top-groups-logo-14.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\top-groups-logo-14.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/top-groups-logo-15.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\top-groups-logo-15.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/top-groups-logo-16.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\top-groups-logo-16.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/top-groups-logo-2.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\top-groups-logo-2.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/top-groups-logo-3.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\top-groups-logo-3.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/top-groups-logo-4.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\top-groups-logo-4.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/top-groups-logo-5.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\top-groups-logo-5.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/top-groups-logo-6.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\top-groups-logo-6.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/top-groups-logo-7.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\top-groups-logo-7.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/top-groups-logo-8.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\top-groups-logo-8.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/top-groups-logo-9.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\top-groups-logo-9.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/tournament-info-icon-1.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\tournament-info-icon-1.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/tournament-info-icon-2.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\tournament-info-icon-2.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/tournament-logo-1.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\tournament-logo-1.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/tournament-logo-2.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\tournament-logo-2.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/tournament-logo-3.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\tournament-logo-3.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/tournament-logo-4.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\tournament-logo-4.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/tournament-logo-5.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\tournament-logo-5.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/tournament-logo-6.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\tournament-logo-6.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/tournament-logo-7.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\tournament-logo-7.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/tournament-logo-8.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\tournament-logo-8.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/tournament-logo-9.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\tournament-logo-9.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/trophy-icon-1.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\trophy-icon-1.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/upload-icon.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\upload-icon.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/upload-img.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\upload-img.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/user-2.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\user-2.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/user-3.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\user-3.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/user-4.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\user-4.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/user-6.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\user-6.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/wallet-icon.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\wallet-icon.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/why-join-icon-1.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\why-join-icon-1.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/why-join-icon-2.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\why-join-icon-2.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/why-join-icon-3.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\why-join-icon-3.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/why-join-icon-4.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\why-join-icon-4.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/why-join-icon-5.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\why-join-icon-5.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/icon/why-join-icon-6.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\icon\why-join-icon-6.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/index4-shape-1.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\index4-shape-1.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/index4-shape-2.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\index4-shape-2.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/index4-shape-3.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\index4-shape-3.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/index4-shape-4.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\index4-shape-4.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/leaderboard-img-1.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\leaderboard-img-1.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/leaderboard-img-10.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\leaderboard-img-10.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/leaderboard-img-11.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\leaderboard-img-11.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/leaderboard-img-12.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\leaderboard-img-12.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/leaderboard-img-13.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\leaderboard-img-13.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/leaderboard-img-14.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\leaderboard-img-14.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/leaderboard-img-15.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\leaderboard-img-15.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/leaderboard-img-16.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\leaderboard-img-16.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/leaderboard-img-17.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\leaderboard-img-17.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/leaderboard-img-18.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\leaderboard-img-18.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/leaderboard-img-19.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\leaderboard-img-19.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/leaderboard-img-2.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\leaderboard-img-2.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/leaderboard-img-3.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\leaderboard-img-3.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/leaderboard-img-4.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\leaderboard-img-4.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/leaderboard-img-5.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\leaderboard-img-5.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/leaderboard-img-6.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\leaderboard-img-6.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/leaderboard-img-7.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\leaderboard-img-7.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/leaderboard-img-8.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\leaderboard-img-8.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/leaderboard-img-9.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\leaderboard-img-9.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/level-up-skills-illus.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\level-up-skills-illus.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/line-effect.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\line-effect.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/logo-alt.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\logo-alt.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/logo-avatar-1.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\logo-avatar-1.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/logo.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\logo.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/monthly-tournament-bg.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\monthly-tournament-bg.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/monthly-tournament-illus.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\monthly-tournament-illus.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/open-vacancies-illus.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\open-vacancies-illus.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/paymsystem-1.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\paymsystem-1.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/paymsystem-2.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\paymsystem-2.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/paymsystem-3.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\paymsystem-3.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/paymsystem-4.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\paymsystem-4.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/paymsystem-5.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\paymsystem-5.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/paymsystem-6.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\paymsystem-6.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/paymsystem-7.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\paymsystem-7.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/paymsystem-8.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\paymsystem-8.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/play-icon-bg.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\play-icon-bg.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/play-shape-1.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\play-shape-1.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/post-img-1.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\post-img-1.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/post-img-10.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\post-img-10.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/post-img-11.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\post-img-11.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/post-img-12.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\post-img-12.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/post-img-13.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\post-img-13.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/post-img-14.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\post-img-14.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/post-img-15.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\post-img-15.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/post-img-16.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\post-img-16.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/post-img-17.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\post-img-17.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/post-img-18.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\post-img-18.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/post-img-19.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\post-img-19.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/post-img-2.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\post-img-2.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/post-img-20.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\post-img-20.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/post-img-21.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\post-img-21.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/post-img-22.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\post-img-22.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/post-img-23.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\post-img-23.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/post-img-24.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\post-img-24.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/post-img-25.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\post-img-25.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/post-img-26.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\post-img-26.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/post-img-27.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\post-img-27.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/post-img-28.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\post-img-28.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/post-img-29.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\post-img-29.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/post-img-3.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\post-img-3.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/post-img-4.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\post-img-4.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/post-img-5.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\post-img-5.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/post-img-6.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\post-img-6.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/post-img-7.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\post-img-7.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/post-img-8.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\post-img-8.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/post-img-9.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\post-img-9.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/products-image-1.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\products-image-1.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/products-image-10.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\products-image-10.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/products-image-11.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\products-image-11.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/products-image-12.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\products-image-12.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/products-image-2.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\products-image-2.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/products-image-3.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\products-image-3.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/products-image-4.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\products-image-4.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/products-image-5.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\products-image-5.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/products-image-6.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\products-image-6.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/products-image-7.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\products-image-7.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/products-image-8.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\products-image-8.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/products-image-9.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\products-image-9.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/profile-image-1.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\profile-image-1.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/profile-image-2.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\profile-image-2.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/profile-image-3.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\profile-image-3.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/public-profile-bg.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\public-profile-bg.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/rank-bg.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\rank-bg.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/shop-img.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\shop-img.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/shop-section-bg.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\shop-section-bg.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/signup-signin-bg.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\signup-signin-bg.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/table-img-1.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\table-img-1.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/table-img-10.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\table-img-10.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/table-img-2.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\table-img-2.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/table-img-3.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\table-img-3.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/table-img-4.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\table-img-4.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/table-img-5.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\table-img-5.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/table-img-6.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\table-img-6.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/table-img-7.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\table-img-7.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/table-img-8.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\table-img-8.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/table-img-9.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\table-img-9.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/team-bg.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\team-bg.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/team-img-1.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\team-img-1.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/team-img-2.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\team-img-2.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/team-img-3.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\team-img-3.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/team-img-4.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\team-img-4.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/teams-img-1.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\teams-img-1.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/teams-img-2.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\teams-img-2.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/teams-img-3.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\teams-img-3.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/teams-img-4.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\teams-img-4.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/top-gamers-1.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\top-gamers-1.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/top-gamers-10.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\top-gamers-10.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/top-gamers-11.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\top-gamers-11.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/top-gamers-12.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\top-gamers-12.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/top-gamers-2.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\top-gamers-2.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/top-gamers-3.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\top-gamers-3.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/top-gamers-4.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\top-gamers-4.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/top-gamers-5.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\top-gamers-5.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/top-gamers-6.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\top-gamers-6.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/top-gamers-7.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\top-gamers-7.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/top-gamers-8.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\top-gamers-8.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/top-gamers-9.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\top-gamers-9.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/top-games-bg1.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\top-games-bg1.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/tournament-banner.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\tournament-banner.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/tournament-info-cover-.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\tournament-info-cover-.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/tournament-info-logo.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\tournament-info-logo.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/tournaments-img-1.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\tournaments-img-1.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/tournaments-img-10.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\tournaments-img-10.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/tournaments-img-11.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\tournaments-img-11.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/tournaments-img-12.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\tournaments-img-12.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/tournaments-img-13.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\tournaments-img-13.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/tournaments-img-2.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\tournaments-img-2.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/tournaments-img-3.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\tournaments-img-3.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/tournaments-img-4.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\tournaments-img-4.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/tournaments-img-5.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\tournaments-img-5.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/tournaments-img-6.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\tournaments-img-6.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/tournaments-img-7.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\tournaments-img-7.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/tournaments-img-8.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\tournaments-img-8.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/tournaments-img-9.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\tournaments-img-9.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/video-bg-2.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\video-bg-2.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/video-bg.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\video-bg.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/winner-bg.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\winner-bg.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/images/winner-logo.png
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\images\winner-logo.png
+Content Type: image/png
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/js/bootstrap.min.js
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\js\bootstrap.min.js
+Content Type: application/javascript
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/js/jquery-ui.js
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\js\jquery-ui.js
+Content Type: application/javascript
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/js/jquery.min.js
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\js\jquery.min.js
+Content Type: application/javascript
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/js/main.js
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\js\main.js
+Content Type: application/javascript
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/js/plugin/apexcharts.js
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\js\plugin\apexcharts.js
+Content Type: application/javascript
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/js/plugin/jquery.downCount.js
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\js\plugin\jquery.downCount.js
+Content Type: application/javascript
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/js/plugin/jquery.magnific-popup.min.js
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\js\plugin\jquery.magnific-popup.min.js
+Content Type: application/javascript
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/js/plugin/jquery.nice-select.min.js
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\js\plugin\jquery.nice-select.min.js
+Content Type: application/javascript
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/js/plugin/odometer.min.js
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\js\plugin\odometer.min.js
+Content Type: application/javascript
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/js/plugin/owl.carousel.min.js
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\js\plugin\owl.carousel.min.js
+Content Type: application/javascript
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/js/plugin/plugin.js
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\js\plugin\plugin.js
+Content Type: application/javascript
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/js/plugin/slick.js
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\js\plugin\slick.js
+Content Type: application/javascript
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/js/plugin/viewport.jquery.js
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\js\plugin\viewport.jquery.js
+Content Type: application/javascript
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/js/plugin/waypoint.min.js
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\js\plugin\waypoint.min.js
+Content Type: application/javascript
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/js/plugin/wow.min.js
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\js\plugin\wow.min.js
+Content Type: application/javascript
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/webfonts/arafat-font.eot
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\webfonts\arafat-font.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/webfonts/arafat-font.eot?
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\webfonts\arafat-font-1.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/webfonts/arafat-font.svg
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\webfonts\arafat-font.svg
+Content Type: image/svg+xml
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/webfonts/arafat-font.ttf
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\webfonts\arafat-font.ttf
+Content Type: font/ttf
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/webfonts/arafat-font.woff
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\webfonts\arafat-font.woff
+Content Type: font/woff
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/webfonts/fa-brands-400.eot
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\webfonts\fa-brands-400.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/webfonts/fa-brands-400.eot?
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\webfonts\fa-brands-400-1.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/webfonts/fa-brands-400.svg
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\webfonts\fa-brands-400.svg
+Content Type: image/svg+xml
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/webfonts/fa-brands-400.ttf
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\webfonts\fa-brands-400.ttf
+Content Type: font/ttf
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/webfonts/fa-brands-400.woff
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\webfonts\fa-brands-400.woff
+Content Type: font/woff
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/webfonts/fa-brands-400.woff2
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\webfonts\fa-brands-400.woff2
+Content Type: font/woff2
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/webfonts/fa-regular-400.eot
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\webfonts\fa-regular-400.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/webfonts/fa-regular-400.eot?
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\webfonts\fa-regular-400-1.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/webfonts/fa-regular-400.svg
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\webfonts\fa-regular-400.svg
+Content Type: image/svg+xml
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/webfonts/fa-regular-400.ttf
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\webfonts\fa-regular-400.ttf
+Content Type: font/ttf
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/webfonts/fa-regular-400.woff
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\webfonts\fa-regular-400.woff
+Content Type: font/woff
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/webfonts/fa-regular-400.woff2
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\webfonts\fa-regular-400.woff2
+Content Type: font/woff2
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/webfonts/fa-solid-900.eot
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\webfonts\fa-solid-900.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/webfonts/fa-solid-900.eot?
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\webfonts\fa-solid-900-1.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/webfonts/fa-solid-900.svg
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\webfonts\fa-solid-900.svg
+Content Type: image/svg+xml
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/webfonts/fa-solid-900.ttf
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\webfonts\fa-solid-900.ttf
+Content Type: font/ttf
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/webfonts/fa-solid-900.woff
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\webfonts\fa-solid-900.woff
+Content Type: font/woff
+
+Uri: https://pixner.net/dooplo3/main-v2/assets/webfonts/fa-solid-900.woff2
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\assets\webfonts\fa-solid-900.woff2
+Content Type: font/woff2
+
+Uri: https://pixner.net/dooplo3/main-v2/calculate-shipping-1.html
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\calculate-shipping-1.html
+Content Type: text/html
+
+Uri: https://pixner.net/dooplo3/main-v2/calculate-shipping-2.html
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\calculate-shipping-2.html
+Content Type: text/html
+
+Uri: https://pixner.net/dooplo3/main-v2/careers-details.html
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\careers-details.html
+Content Type: text/html
+
+Uri: https://pixner.net/dooplo3/main-v2/careers.html
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\careers.html
+Content Type: text/html
+
+Uri: https://pixner.net/dooplo3/main-v2/checkout.html
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\checkout.html
+Content Type: text/html
+
+Uri: https://pixner.net/dooplo3/main-v2/community.html
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\community.html
+Content Type: text/html
+
+Uri: https://pixner.net/dooplo3/main-v2/error.html
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\error.html
+Content Type: text/html
+
+Uri: https://pixner.net/dooplo3/main-v2/features.html
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\features.html
+Content Type: text/html
+
+Uri: https://pixner.net/dooplo3/main-v2/games-details.html
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\games-details.html
+Content Type: text/html
+
+Uri: https://pixner.net/dooplo3/main-v2/games.html
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\games.html
+Content Type: text/html
+
+Uri: https://pixner.net/dooplo3/main-v2/group-details.html
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\group-details.html
+Content Type: text/html
+
+Uri: https://pixner.net/dooplo3/main-v2/group-finder.html
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\group-finder.html
+Content Type: text/html
+
+Uri: https://pixner.net/dooplo3/main-v2/help-center-2.html
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\help-center-2.html
+Content Type: text/html
+
+Uri: https://pixner.net/dooplo3/main-v2/help-center-3.html
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\help-center-3.html
+Content Type: text/html
+
+Uri: https://pixner.net/dooplo3/main-v2/help-center.html
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\help-center.html
+Content Type: text/html
+
+Uri: https://pixner.net/dooplo3/main-v2/how-works.html
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\how-works.html
+Content Type: text/html
+
+Uri: https://pixner.net/dooplo3/main-v2/index-2.html
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\index-2.html
+Content Type: text/html
+
+Uri: https://pixner.net/dooplo3/main-v2/index-3.html
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\index-3.html
+Content Type: text/html
+
+Uri: https://pixner.net/dooplo3/main-v2/index-4.html
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\index-4.html
+Content Type: text/html
+
+Uri: https://pixner.net/dooplo3/main-v2/index-5.html
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\index-5.html
+Content Type: text/html
+
+Uri: https://pixner.net/dooplo3/main-v2/index.html
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\index.html
+Content Type: text/html
+
+Uri: https://pixner.net/dooplo3/main-v2/leaderboard.html
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\leaderboard.html
+Content Type: text/html
+
+Uri: https://pixner.net/dooplo3/main-v2/matchfinders.html
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\matchfinders.html
+Content Type: text/html
+
+Uri: https://pixner.net/dooplo3/main-v2/play-as-you-go.html
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\play-as-you-go.html
+Content Type: text/html
+
+Uri: https://pixner.net/dooplo3/main-v2/privacy-policy.html
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\privacy-policy.html
+Content Type: text/html
+
+Uri: https://pixner.net/dooplo3/main-v2/private-profile.html
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\private-profile.html
+Content Type: text/html
+
+Uri: https://pixner.net/dooplo3/main-v2/public-profile.html
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\public-profile.html
+Content Type: text/html
+
+Uri: https://pixner.net/dooplo3/main-v2/shop-cart.html
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\shop-cart.html
+Content Type: text/html
+
+Uri: https://pixner.net/dooplo3/main-v2/shop-details-2.html
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\shop-details-2.html
+Content Type: text/html
+
+Uri: https://pixner.net/dooplo3/main-v2/shop-details-3.html
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\shop-details-3.html
+Content Type: text/html
+
+Uri: https://pixner.net/dooplo3/main-v2/shop-details.html
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\shop-details.html
+Content Type: text/html
+
+Uri: https://pixner.net/dooplo3/main-v2/shop.html
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\shop.html
+Content Type: text/html
+
+Uri: https://pixner.net/dooplo3/main-v2/sign-in.html
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\sign-in.html
+Content Type: text/html
+
+Uri: https://pixner.net/dooplo3/main-v2/sign-up.html
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\sign-up.html
+Content Type: text/html
+
+Uri: https://pixner.net/dooplo3/main-v2/terms-conditions.html
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\terms-conditions.html
+Content Type: text/html
+
+Uri: https://pixner.net/dooplo3/main-v2/tournament-details.html
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\tournament-details.html
+Content Type: text/html
+
+Uri: https://pixner.net/dooplo3/main-v2/tournament.html
+File Name: C:\Downloaded Web Sites\pixner.net\dooplo3\main-v2\tournament.html
+Content Type: text/html
+
+Uri: https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516
+File Name: C:\Downloaded Web Sites\pixner.net\beacon.min.js\v8c78df7c7c0f484497ecbca7046644da1771523124516
+Content Type: text/javascript
+
